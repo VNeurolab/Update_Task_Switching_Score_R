@@ -1,3 +1,3 @@
-#Summary
-This code is used to update the scoring for task switching in case there's another participant's data to add \n
+Summary :
+This code is used to update the scoring for task switching in case there's another participant's data to add.
 it can also be used to score data individually or per group
